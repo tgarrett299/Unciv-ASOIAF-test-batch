@@ -59,7 +59,23 @@
     "Consumes [1] [Dragon Eggs]",
     "Can be purchased for [1500] [Gold] [in all cities]"
   ]
+},
+  {
+  "name": "Kingsguard",
+  "unitType": "Sword",
+  "uniqueTo": "Targaryens",
+  "replaces": "Longswordsman",
+  "movement": 2,
+  "strength": 27,
+  "cost": 180,
+  "requiredTech": "Steel",
+  "upgradesTo": "Rifleman",
+  "obsoleteTech": "Rifling",
+  "uniques": [
+    "Consumes [2] [Iron]",
+    "Can be purchased for [500] [Gold] [in all cities]",
+    "[+7]% Strength bonus for [Military] units within [1] tiles"
+  ],
+  "attackSound": "metalhit"
 }
-
-
 ]
