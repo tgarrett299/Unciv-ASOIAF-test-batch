@@ -49,7 +49,7 @@
     "Snow+Hill+Aluminum+Lannister Mine": ["Snow", "Hill", "Aluminum", "Mine"],
     "Snow+Hill+Coal+Lannister Mine": ["Snow", "Hill", "Coal", "Mine"],
     "Snow+Hill+Iron+Lannister Mine": ["Snow", "Hill", "Iron", "Mine"],
-    "Snow+Hill+Uranium+Lannister Mine": ["Snow", "Hill", "Uranium", "Mine"]
+    "Snow+Hill+Uranium+Lannister Mine": ["Snow", "Hill", "Uranium", "Mine"],
 
      "Grassland+Lannister Mine": ["Grassland", "Mine"],
     "Grassland+Copper+Lannister Mine": ["Grassland", "Copper", "Mine"],
@@ -99,7 +99,7 @@
     "Snow+Aluminum+Lannister Mine": ["Snow", "Aluminum", "Mine"],
     "Snow+Coal+Lannister Mine": ["Snow", "Coal", "Mine"],
     "Snow+Iron+Lannister Mine": ["Snow", "Iron", "Mine"],
-    "Snow+Uranium+Lannister Mine": ["Snow", "Uranium", "Mine"]
+    "Snow+Uranium+Lannister Mine": ["Snow", "Uranium", "Mine"],
 
     "Grassland+Hill+Salt+Lannister Mine": ["Grassland", "Hill", "Salt", "Mine"],
     "Plains+Hill+Salt+Lannister Mine": ["Plains", "Hill", "Salt", "Mine"],
