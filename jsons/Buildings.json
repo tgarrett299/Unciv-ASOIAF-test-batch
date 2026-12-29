@@ -30,5 +30,24 @@
     "percentStatBonus": {
       "gold": 35
   },
+},
+  
+{
+  "name": "Red Keep",
+  "replaces": "Palace",
+  "uniqueTo": "Targaryens",
+  "isNationalWonder": true,
+  "culture": 5,
+  "cost": 0,
+  "uniques": [
+    "Indicates the capital city",
+    "New [Military] units start with [15] XP [in this city]"
+  ],
+  "civilopediaText": [
+    {
+      "text": "The Red Keep, seat of House Targaryen and the royal court in King's Landing."
+    }
+  ]
 }
+
 ]
