@@ -35,5 +35,31 @@
     "Can be purchased for [400] [Gold] [in all cities]"
   ],
   "attackSound": "arrow"
+},
+{
+  "name": "Targaryen Settler",
+  "unitType": "Civilian",
+  "uniqueTo": "Targaryens",
+  "replaces": "Settler",
+  "uniques": [
+    "Unbuildable"
+  ]
+},  
+{
+  "name": "Dragon",
+  "unitType": "Bomber",
+  "uniqueTo": "Targaryens",
+  "movement": 2,
+  "strength": 40,
+  "rangedStrength": 40,
+  "range": 12,
+  "cost": 370,
+  "requiredTech": "Horseback Riding",
+  "uniques": [
+    "Consumes [1] [Dragon Eggs]",
+    "Can be purchased for [1500] [Gold] [in all cities]"
+  ]
 }
+
+
 ]
