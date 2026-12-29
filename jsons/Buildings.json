@@ -111,5 +111,43 @@
       "text": "The Maester's Tower is where the learned men of the Reach preserve knowledge, study the sciences, and advise the great houses."
     }
   ]
+},
+  {
+  "name": "The Iron Throne",
+  "buildingType": "Wonder",
+  "uniqueTo": "Targaryens",
+  "cost": 250,
+  "requiredTech": "Iron Working",
+  "percentStatBonus": {
+    "food": 10,
+    "production": 10,
+    "gold": 10,
+    "science": 10,
+    "culture": 10,
+    "faith": 10
+  },
+  "civilopediaText": [
+    {
+      "text": "Forged from the swords of Aegon the Conqueror's defeated enemies, the Iron Throne is the seat of the King of the Andals and the First Men."
+    }
+  ]
+},
+  {
+  "name": "The Mines of the Rock",
+  "buildingType": "Wonder",
+  "cost": 250,
+  "requiredTech": "Guilds",
+  "gold": 3,
+  "percentStatBonus": {
+    "gold": 33
+  },
+  "uniques": [
+    "Must have an owned [Gold] within [3] tiles"
+  ],
+  "civilopediaText": [
+    {
+      "text": "The vast mines beneath Casterly Rock, source of the wealth and power of House Lannister."
+    }
+  ]
 }
 ]
