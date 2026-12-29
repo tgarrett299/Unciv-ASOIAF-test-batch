@@ -47,7 +47,9 @@
   "uniqueText": "Dragon Eggs sustain the dragons of House Targaryen. Conquered cities cannot be annexed.",
   "uniques": [
     "May not annex cities",
-    "Provides [7] [Dragon Eggs]"
+    "Provides [7] [Dragon Eggs]",
+    "[-90]% City-State Influence degradation",
+    "[+50]% [Gold] [in puppeted cities]"
   ],
   "cities": [
     "King's Landing",
