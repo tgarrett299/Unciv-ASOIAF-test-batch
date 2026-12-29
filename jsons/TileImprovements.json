@@ -1,0 +1,11 @@
+[
+  {
+  "name": "Lannister Mine",
+  "uniqueTo": "Westerlands",
+  "replaces": "Mine",
+  "terrainsCanBeBuiltOn": ["Hill"],
+  "techRequired": "Mining",
+  "gold": 3
+    "turnsToBuild": 7
+}
+]
