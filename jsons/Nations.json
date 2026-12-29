@@ -68,7 +68,7 @@
   "uniqueText": "50% less population unhappiness in non-occupied cities. Plantations provide +2 Food. Settlers cost double Production and Gold.",
   "uniques": [
     "[-50]% Unhappiness from [Population] [in all non-occupied cities]",
-    "[+2 Food] from [Plantation] tiles",
+    "[+2 Food] from [Plantation] tiles [in all cities]",
     "[-10]% Strength <for [Military] units>"
   ],
   "cities": [
