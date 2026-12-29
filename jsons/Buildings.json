@@ -38,6 +38,7 @@
   "uniqueTo": "Targaryens",
   "isNationalWonder": true,
   "culture": 5,
+  "science": 3,
   "cost": 0,
   "uniques": [
     "Indicates the capital city",
