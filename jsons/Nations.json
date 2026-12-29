@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Westerlands",
+    "leaderName": "Tywin Lannister",
+    "adjective": ["Westerland", "Westerlands"],
+    "startBias": ["Hills"],
+    "preferredVictoryType": "Domination",
+    "outerColor": [180, 20, 20],
+    "innerColor": [245, 195, 45],
+    "uniqueName": "A Lannister Always Pays His Debts",
+    "uniqueText": "Mines provide +2 Gold. Military units cost 20% less Gold to purchase.",
+    "uniques": [
+      "[+2 Gold] from every [Mine]",
+      "[Gold] cost of purchasing [Military] units [-20]%"
+    ],
+    "cities": [
+      "Casterly Rock",
+      "Lannisport",
+      "Kayce",
+      "Crakehall",
+      "Ashemark",
+      "Silverhill",
+      "Feastfires",
+      "Cornfield",
+      "Castamere",
+      "Deep Den"
+    ]
+  }
+]

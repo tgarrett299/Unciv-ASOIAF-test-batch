@@ -1,0 +1,20 @@
+[
+  {
+    "name": "The Rock",
+    "replaces": "Palace",
+    "uniqueTo": "Westerlands",
+    "isNationalWonder": true,
+    "production": 3,
+    "science": 3,
+    "gold": 8,
+    "culture": 1,
+    "cityStrength": 2.5,
+    "cost": 0,
+    "uniques": [
+      "Indicates the capital city"
+    ],
+    "civilopediaText": [
+      { "text": "The ancestral seat of House Lannister, built into the great rock overlooking the Sunset Sea." }
+    ]
+  }
+]

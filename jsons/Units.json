@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Westerland Man-at-Arms",
+    "unitType": "Sword",
+    "replaces": "Longswordsman",
+    "uniqueTo": "Westerlands",
+    "movement": 2,
+    "strength": 23,
+    "cost": 150,
+    "requiredTech": "Steel",
+    "obsoleteTech": "Gunpowder",
+    "upgradesTo": "Musketman",
+    "requiredResource": "Iron",
+    "attackSound": "metalhit"
+  }
+]
