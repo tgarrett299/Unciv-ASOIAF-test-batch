@@ -17,5 +17,23 @@
       "Can be purchased for [400] [Gold] [in all cities]"
     ],
     "attackSound": "metalhit"
-  }
+  },
+  {
+  "name": "Westerland Crossbowman",
+  "unitType": "Archery",
+  "uniqueTo": "Westerlands",
+  "replaces": "Crossbowman",
+  "movement": 2,
+  "strength": 14,
+  "rangedStrength": 22,
+  "range": 2,
+  "cost": 140,
+  "requiredTech": "Machinery",
+  "upgradesTo": "Gatling Gun",
+  "uniques": [
+    "Bonus vs wounded units",
+    "Can be purchased for [500] [Gold] [in all cities]"
+  ],
+  "attackSound": "arrow"
+}
 ]
