@@ -1,0 +1,10 @@
+[
+  {
+    "name": "Dragon Eggs",
+    "resourceType": "Strategic",
+    "terrainsCanBeFoundOn": [],
+    "uniques": [
+      "No natural generation"
+    ]
+  }
+]
