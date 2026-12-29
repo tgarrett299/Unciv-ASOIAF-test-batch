@@ -1,1 +1,9 @@
-
+{
+  "ruleVariants": {
+    "Grassland+Hill+Lannister Mine": ["Grassland", "Hill", "Mine"],
+    "Plains+Hill+Lannister Mine": ["Plains", "Hill", "Mine"],
+    "Desert+Hill+Lannister Mine": ["Desert", "Hill", "Mine"],
+    "Tundra+Hill+Lannister Mine": ["Tundra", "Hill", "Mine"],
+    "Snow+Hill+Lannister Mine": ["Snow", "Hill", "Mine"]
+  }
+}
