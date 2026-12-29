@@ -96,5 +96,58 @@
     "Unbuildable",
     "Uncapturable"
   ]
+},
+  {
+  "name": "Reach Settler",
+  "unitType": "Civilian",
+  "uniqueTo": "Reach",
+  "replaces": "Settler",
+  "movement": 2,
+  "cost": 212,
+  "requiredTech": "Agriculture",
+  "hurryCostModifier": 20,
+  "uniques": [
+    "Founds a new city <by consuming this unit>",
+    "Excess Food converted to Production when under construction",
+    "Requires at least [2] population"
+  ]
+},
+  {
+  "name": "Knight of the Reach",
+  "unitType": "Mounted",
+  "uniqueTo": "Reach",
+  "replaces": "Knight",
+  "movement": 5,
+  "strength": 24,
+  "cost": 150,
+  "requiredTech": "Chivalry",
+  "obsoleteTech": "Military Science",
+  "upgradesTo": "Cavalry",
+  "requiredResource": "Horses",
+  "uniques": [
+    "Can move after attacking",
+    "No defensive terrain bonus",
+    "[-33]% Strength <vs cities> <when attacking>",
+    "Never appears as a Barbarian unit",
+    "Can be purchased for [520] [Gold] [in all cities]"
+  ],
+  "attackSound": "horse"
+},
+  {
+  "name": "Reach Pikeman",
+  "unitType": "Sword",
+  "uniqueTo": "Reach",
+  "replaces": "Pikeman",
+  "movement": 2,
+  "strength": 18,
+  "cost": 100,
+  "requiredTech": "Civil Service",
+  "obsoleteTech": "Rifling",
+  "upgradesTo": "Lancer",
+  "uniques": [
+    "[+200]% Strength <vs [Mounted] units>",
+    "Can be purchased for [380] [Gold] [in all cities]"
+  ],
+  "attackSound": "metalhit"
 }
 ]
