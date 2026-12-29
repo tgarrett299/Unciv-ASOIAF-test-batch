@@ -4,7 +4,7 @@ size: 64, 64
 format: RGBA8888
 filter: MipMapLinearLinear, MipMapLinearLinear
 repeat: none
-TileSets/FantasyHex/Tiles/Mine
+TileSets/HexaRealm/Tiles/Mine
   rotate: false
   xy: 4, 4
   size: 32, 28
