@@ -16,5 +16,20 @@
     "civilopediaText": [
       { "text": "The ancestral seat of House Lannister, built into the great rock overlooking the Sunset Sea." }
     ]
-  }
+  },
+  {
+  "name": "Gold Vault",
+  "uniqueTo": "Westerlands",
+  "replaces": "Market",
+  "cost": 120,
+  "requiredTech": "Currency",
+  "specialistSlots": 2,
+  "specialist": "Merchant",
+  "stats": {
+    "Gold": 5
+  },
+    "percenyStatBonus": {
+      "gold": 35
+  },
+}
 ]
