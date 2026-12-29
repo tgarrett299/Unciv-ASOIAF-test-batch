@@ -2,15 +2,19 @@
   {
     "name": "Westerland Man-at-Arms",
     "unitType": "Sword",
-    "replaces": "Longswordsman",
     "uniqueTo": "Westerlands",
+    "replaces": "Longswordsman",
     "movement": 2,
     "strength": 23,
     "cost": 150,
     "requiredTech": "Steel",
-    "obsoleteTech": "Gunpowder",
     "upgradesTo": "Musketman",
+    "obsoleteTech": "Gunpowder",
     "requiredResource": "Iron",
+    "uniques": [
+      "Can build [Road] improvements on tiles",
+      "Can build [Mine] improvements on tiles"
+    ],
     "attackSound": "metalhit"
   }
 ]
