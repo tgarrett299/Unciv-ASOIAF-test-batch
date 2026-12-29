@@ -38,4 +38,5 @@ jobs:
           commit-message: Autoupdate
           title: Autoupdate
           body: Automatically generated Unciv updates.
-          branch: unciv-autoupdate
+          branch: unciv-autoupdate-clean
+          delete-branch: true
