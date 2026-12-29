@@ -23,12 +23,11 @@
   "replaces": "Market",
   "cost": 120,
   "requiredTech": "Currency",
-  "specialistSlots": 2,
-  "specialist": "Merchant",
-  "stats": {
-    "Gold": 5
+  "specialistSlots": {
+    "Merchant": 2
   },
-    "percenyStatBonus": {
+    "gold": 5,
+    "percentStatBonus": {
       "gold": 35
   },
 }
