@@ -13,7 +13,8 @@
     "requiredResource": "Iron",
     "uniques": [
       "Can build [Road] improvements on tiles",
-      "Can build [Mine] improvements on tiles"
+      "Can build [Mine] improvements on tiles",
+      "Can be purchased for [400] [Gold] [in all cities]"
     ],
     "attackSound": "metalhit"
   }
