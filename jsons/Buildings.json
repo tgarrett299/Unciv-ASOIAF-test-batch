@@ -37,8 +37,10 @@
   "replaces": "Palace",
   "uniqueTo": "Targaryens",
   "isNationalWonder": true,
+  "production": 3,
   "culture": 5,
   "science": 3,
+  "gold": 8,
   "cost": 0,
   "uniques": [
     "Indicates the capital city",
