@@ -56,6 +56,60 @@
     "King's Landing",
     "Dragonstone"
   ]
+}, 
+{
+  "name": "Reach",
+  "leaderName": "Mace Tyrell",
+  "adjective": ["Reach", "Reach"],
+  "startBias": ["Grassland"],
+  "preferredVictoryType": "Scientific",
+  "outerColor": [218, 181, 70],
+  "innerColor": [34, 110, 62],
+  "uniqueName": "The Bounty of the Reach",
+  "uniqueText": "50% less population unhappiness in non-occupied cities. Plantations provide +2 Food. Settlers cost double Production and Gold.",
+  "uniques": [
+    "[-50]% Unhappiness from [Population] [in all non-occupied cities]",
+    "[+2 Food] from [Plantation] tiles",
+    "[-10]% Strength <for [Military] units>"
+  ],
+  "cities": [
+    "Highgarden",
+    "Oldtown",
+    "Ashford",
+    "Bitterbridge",
+    "Cuy",
+    "Grassy Vale",
+    "Longtable",
+    "Tumbleton",
+    "Lord Hewett's Town",
+    "Bandallon",
+    "Blackcrown",
+    "Brightwater Keep",
+    "Cider Hall",
+    "Coldmoat",
+    "Dunstonbury",
+    "Goldengrove",
+    "Grassfield Keep",
+    "Hammerhal",
+    "Honeyholt",
+    "Horn Hill",
+    "Hollyhall",
+    "Ivyhall",
+    "Oakenshield",
+    "Old Oak",
+    "Standfast",
+    "Three Towers",
+    "Uplands",
+    "Appleton",
+    "Dosk",
+    "Little Dosk",
+    "Grimston",
+    "Hog's Head",
+    "New Barrel",
+    "Nunny",
+    "Greenshield",
+    "Grayshield"
+  ]
 }
 
 ]
