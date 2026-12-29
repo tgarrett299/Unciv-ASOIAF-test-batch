@@ -1,9 +1,54 @@
+
 {
   "ruleVariants": {
     "Grassland+Hill+Lannister Mine": ["Grassland", "Hill", "Mine"],
+    "Grassland+Hill+Copper+Lannister Mine": ["Grassland", "Hill", "Copper", "Mine"],
+    "Grassland+Hill+Gems+Lannister Mine": ["Grassland", "Hill", "Gems", "Mine"],
+    "Grassland+Hill+Gold Ore+Lannister Mine": ["Grassland", "Hill", "Gold Ore", "Mine"],
+    "Grassland+Hill+Silver+Lannister Mine": ["Grassland", "Hill", "Silver", "Mine"],
+    "Grassland+Hill+Aluminum+Lannister Mine": ["Grassland", "Hill", "Aluminum", "Mine"],
+    "Grassland+Hill+Coal+Lannister Mine": ["Grassland", "Hill", "Coal", "Mine"],
+    "Grassland+Hill+Iron+Lannister Mine": ["Grassland", "Hill", "Iron", "Mine"],
+    "Grassland+Hill+Uranium+Lannister Mine": ["Grassland", "Hill", "Uranium", "Mine"],
+
     "Plains+Hill+Lannister Mine": ["Plains", "Hill", "Mine"],
+    "Plains+Hill+Copper+Lannister Mine": ["Plains", "Hill", "Copper", "Mine"],
+    "Plains+Hill+Gems+Lannister Mine": ["Plains", "Hill", "Gems", "Mine"],
+    "Plains+Hill+Gold Ore+Lannister Mine": ["Plains", "Hill", "Gold Ore", "Mine"],
+    "Plains+Hill+Silver+Lannister Mine": ["Plains", "Hill", "Silver", "Mine"],
+    "Plains+Hill+Aluminum+Lannister Mine": ["Plains", "Hill", "Aluminum", "Mine"],
+    "Plains+Hill+Coal+Lannister Mine": ["Plains", "Hill", "Coal", "Mine"],
+    "Plains+Hill+Iron+Lannister Mine": ["Plains", "Hill", "Iron", "Mine"],
+    "Plains+Hill+Uranium+Lannister Mine": ["Plains", "Hill", "Uranium", "Mine"],
+
     "Desert+Hill+Lannister Mine": ["Desert", "Hill", "Mine"],
+    "Desert+Hill+Copper+Lannister Mine": ["Desert", "Hill", "Copper", "Mine"],
+    "Desert+Hill+Gems+Lannister Mine": ["Desert", "Hill", "Gems", "Mine"],
+    "Desert+Hill+Gold Ore+Lannister Mine": ["Desert", "Hill", "Gold Ore", "Mine"],
+    "Desert+Hill+Silver+Lannister Mine": ["Desert", "Hill", "Silver", "Mine"],
+    "Desert+Hill+Aluminum+Lannister Mine": ["Desert", "Hill", "Aluminum", "Mine"],
+    "Desert+Hill+Coal+Lannister Mine": ["Desert", "Hill", "Coal", "Mine"],
+    "Desert+Hill+Iron+Lannister Mine": ["Desert", "Hill", "Iron", "Mine"],
+    "Desert+Hill+Uranium+Lannister Mine": ["Desert", "Hill", "Uranium", "Mine"],
+
     "Tundra+Hill+Lannister Mine": ["Tundra", "Hill", "Mine"],
-    "Snow+Hill+Lannister Mine": ["Snow", "Hill", "Mine"]
+    "Tundra+Hill+Copper+Lannister Mine": ["Tundra", "Hill", "Copper", "Mine"],
+    "Tundra+Hill+Gems+Lannister Mine": ["Tundra", "Hill", "Gems", "Mine"],
+    "Tundra+Hill+Gold Ore+Lannister Mine": ["Tundra", "Hill", "Gold Ore", "Mine"],
+    "Tundra+Hill+Silver+Lannister Mine": ["Tundra", "Hill", "Silver", "Mine"],
+    "Tundra+Hill+Aluminum+Lannister Mine": ["Tundra", "Hill", "Aluminum", "Mine"],
+    "Tundra+Hill+Coal+Lannister Mine": ["Tundra", "Hill", "Coal", "Mine"],
+    "Tundra+Hill+Iron+Lannister Mine": ["Tundra", "Hill", "Iron", "Mine"],
+    "Tundra+Hill+Uranium+Lannister Mine": ["Tundra", "Hill", "Uranium", "Mine"],
+
+    "Snow+Hill+Lannister Mine": ["Snow", "Hill", "Mine"],
+    "Snow+Hill+Copper+Lannister Mine": ["Snow", "Hill", "Copper", "Mine"],
+    "Snow+Hill+Gems+Lannister Mine": ["Snow", "Hill", "Gems", "Mine"],
+    "Snow+Hill+Gold Ore+Lannister Mine": ["Snow", "Hill", "Gold Ore", "Mine"],
+    "Snow+Hill+Silver+Lannister Mine": ["Snow", "Hill", "Silver", "Mine"],
+    "Snow+Hill+Aluminum+Lannister Mine": ["Snow", "Hill", "Aluminum", "Mine"],
+    "Snow+Hill+Coal+Lannister Mine": ["Snow", "Hill", "Coal", "Mine"],
+    "Snow+Hill+Iron+Lannister Mine": ["Snow", "Hill", "Iron", "Mine"],
+    "Snow+Hill+Uranium+Lannister Mine": ["Snow", "Hill", "Uranium", "Mine"]
   }
 }
