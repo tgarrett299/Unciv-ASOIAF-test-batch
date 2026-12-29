@@ -65,5 +65,49 @@
     "Can carry [3] extra [Air] units"
   ],
   "requiredTech": "Horseback Riding"
+},
+  {
+  "name": "Highgarden Keep",
+  "replaces": "Palace",
+  "uniqueTo": "Reach",
+  "isNationalWonder": true,
+  "production": 3,
+  "food": 5,
+  "science": 3,
+  "gold": 3,
+  "culture": 1,
+  "cost": 0,
+  "uniques": [
+    "Indicates the capital city",
+    "[+1 Culture] from [Plantation] tiles [in this city]"
+  ],
+  "civilopediaText": [
+    {
+      "text": "Highgarden, the ancestral seat of House Tyrell, is the heart of the Reach and one of the most prosperous castles in the Seven Kingdoms."
+    }
+  ]
+},
+  {
+  "name": "Maester's Tower",
+  "replaces": "University",
+  "uniqueTo": "Reach",
+  "maintenance": 2,
+  "hurryCostModifier": 15,
+  "percentStatBonus": {
+    "science": 43
+  },
+  "specialistSlots": {
+    "Scientist": 2
+  },
+  "requiredBuilding": "Library",
+  "uniques": [
+    "[+2 Science] from [Jungle] tiles [in this city]"
+  ],
+  "requiredTech": "Education",
+  "civilopediaText": [
+    {
+      "text": "The Maester's Tower is where the learned men of the Reach preserve knowledge, study the sciences, and advise the great houses."
+    }
+  ]
 }
 ]
