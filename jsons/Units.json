@@ -42,7 +42,8 @@
   "uniqueTo": "Targaryens",
   "replaces": "Settler",
   "uniques": [
-    "Unbuildable"
+    "Unbuildable",
+    "Founds a new city <by consuming this unit>"
   ]
 },  
 {
