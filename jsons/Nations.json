@@ -44,7 +44,8 @@
   "outerColor": [15, 15, 15],
   "innerColor": [180, 20, 20],
   "uniqueName": "Blood of the Dragon",
-  "uniqueText": "Dragon Eggs sustain the dragons of House Targaryen. Conquered cities cannot be annexed.",
+  "uniqueText": 
+"uniqueText": "Begins with 7 Dragon Eggs. City-State Influence degrades 90% more slowly. Puppeted cities generate 50% more Gold. Cannot annex conquered cities.",
   "uniques": [
     "May not annex cities",
     "Provides [7] [Dragon Eggs]",
