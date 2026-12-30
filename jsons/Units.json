@@ -190,5 +190,42 @@
     "Can be purchased for [650] [Gold] [in all cities]"
   ],
   "attackSound": "nonmetalhit"
+},
+  {
+  "name": "Stark Man-at-Arms",
+  "unitType": "Sword",
+  "uniqueTo": "North",
+  "replaces": "Longswordsman",
+  "movement": 2,
+  "strength": 24,
+  "cost": 150,
+  "requiredTech": "Steel",
+  "requiredResource": "Iron",
+  "upgradesTo": "Musketman",
+  "obsoleteTech": "Gunpowder",
+  "uniques": [
+    "Starts with [Drill I] promotion",
+    "Can be purchased for [500] [Gold] [in all cities]"
+  ],
+  "attackSound": "metalhit"
+},
+{
+  "name": "Northern Bowman",
+  "unitType": "Archery",
+  "uniqueTo": "North",
+  "replaces": "Composite Bowman",
+  "movement": 3,
+  "strength": 8,
+  "rangedStrength": 14,
+  "range": 2,
+  "cost": 90,
+  "requiredTech": "Construction",
+  "upgradesTo": "Crossbowman",
+  "uniques": [
+    "Ignores terrain cost"
+  ],
+  "attackSound": "arrow"
 }
+
+
 ]
