@@ -331,5 +331,48 @@
     "Can be purchased for [380] [Gold] [in all cities]"
   ],
   "attackSound": "metalhit"
+},
+  {
+  "name": "Ironborn Longship",
+  "unitType": "Ranged Water",
+  "uniqueTo": "Iron Islands",
+  "replaces": "Caravel",
+  "movement": 7,
+  "strength": 23,
+  "rangedStrength": 7,
+  "cost": 160,
+  "requiredTech": "Astronomy",
+  "upgradesTo": "Destroyer",
+  "obsoleteTech": "Combustion",
+  "hurryCostModifier": 30,
+  "promotions": [
+    "Coastal Raider I"
+  ],
+  "uniques": [
+    "[+2] Sight",
+    "Can be purchased for [650] [Gold] [in all cities]"
+  ],
+  "attackSound": "nonmetalhit"
+},
+  {
+  "name": "Ironborn Raider",
+  "unitType": "Sword",
+  "uniqueTo": "Iron Islands",
+  "replaces": "Swordsman",
+  "movement": 2,
+  "strength": 17,
+  "cost": 90,
+  "requiredTech": "Iron Working",
+  "requiredResource": "Iron",
+  "upgradesTo": "Longswordsman",
+  "obsoleteTech": "Gunpowder",
+  "hurryCostModifier": 20,
+  "uniques": [
+    "Can be purchased for [420] [Gold] [in all cities]",
+    "[1] Movement point cost to embark",
+    "[1] Movement point cost to disembark",
+    "[+2] Movement <for [Embarked] units>"
+  ],
+  "attackSound": "metalhit"
 }
 ]
