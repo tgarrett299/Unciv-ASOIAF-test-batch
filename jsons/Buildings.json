@@ -323,5 +323,41 @@
       "text": "The Riverside Gardens of the Riverlands flourish along the banks of its many rivers, providing places of contemplation and prosperity for the great houses."
     }
   ]
+},
+  {
+  "name": "Storm's End Palace",
+  "replaces": "Palace",
+  "uniqueTo": "Stormlands",
+  "isNationalWonder": true,
+  "production": 3,
+  "science": 3,
+  "gold": 3,
+  "culture": 1,
+  "cityStrength": 5,
+  "cost": 0,
+  "uniques": [
+    "Indicates the capital city",
+    "New [Military] units start with [30] XP [in this city]"
+  ],
+  "civilopediaText": [
+    {
+      "text": "Storm's End, the ancestral seat of House Baratheon, stands against the storms of Shipbreaker Bay."
+    }
+  ]
+},
+  {
+  "name": "Stormlands Barracks",
+  "replaces": "Barracks",
+  "uniqueTo": "Stormlands",
+  "happiness": 1,
+  "culture": 1,
+  "uniques": [
+    "New [Military] units start with [15] XP [in this city]"
+  ],
+  "civilopediaText": [
+    {
+      "text": "The Stormlands Barracks houses and trains the warriors of the Stormlands, preparing them to answer the call of House Baratheon."
+    }
+  ]
 }
 ]
