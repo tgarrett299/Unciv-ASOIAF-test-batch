@@ -293,5 +293,40 @@
     "Summerhall",
     "Blackbog"
   ]
+},
+  {
+  "name": "Dorne",
+  "leaderName": "Doran Martell",
+  "adjective": ["Dornish", "Dornishmen"],
+  "startBias": ["Desert"],
+  "preferredVictoryType": "Cultural",
+  "outerColor": [255, 208, 138],
+  "innerColor": [255, 140, 0],
+  "uniqueName": "Unbowed, Unbent, Unbroken",
+  "uniqueText": "Desert tiles, including Desert Floodplains, provide +1 Food and +1 Production. Golden Ages last 100% longer.",
+  "uniques": [
+    "[+1 Food] from [Desert] tiles [in all cities]",
+    "[+1 Production] from [Desert] tiles [in all cities]",
+    "[+100]% Golden Age length"
+  ],
+  "cities": [
+    "Sunspear",
+  "Planky Town",
+  "Shadow City",
+  "High Hermitage",
+  "Skyreach",
+  "Yronwood",
+  "Blackmont",
+  "King's Grave",
+  "Sandstone",
+  "Hellholt",
+  "God's Grace",
+  "Saltshore",
+  "Ghost Hill",
+  "The Tor",
+  "Lemonwood",
+  "Spotswood",
+  "Hellsgate Hall"
+  ]
 }
 ]
