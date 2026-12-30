@@ -7,5 +7,18 @@
   "techRequired": "Mining",
   "gold": 3
     "turnsToBuild": 7
+},
+  {
+  "name": "Mountain Tunnels",
+  "type": "Improvement",
+  "uniqueTo": "Vale",
+  "replaces": "Mine",
+  "terrainsCanBeBuiltOn": ["Hill"],
+  "techRequired": "Mining",
+  "production": 1,
+  "turnsToBuild": 7,
+  "uniques": [
+    "[+2 Production] for each adjacent [Mountain]"
+  ]
 }
 ]
