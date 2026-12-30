@@ -203,9 +203,12 @@
   "requiredResource": "Iron",
   "upgradesTo": "Musketman",
   "obsoleteTech": "Gunpowder",
-  "uniques": [
-    "Starts with [Drill I] promotion",
-    "Can be purchased for [500] [Gold] [in all cities]"
+  "promotions": [
+  "Drill I"
+],
+"uniques": [
+  "Can be purchased for [500] [Gold] [in all cities]"
+],
   ],
   "attackSound": "metalhit"
 },
