@@ -243,5 +243,45 @@
       "text": "The sprawling and overcrowded district of King's Landing, where the smallfolk struggle to survive amid poverty, disease, and squalor."
     }
   ]
+},  
+{
+  "name": "Winterfell Keep",
+  "replaces": "Palace",
+  "uniqueTo": "North",
+  "isNationalWonder": true,
+  "production": 3,
+  "science": 3,
+  "gold": 3,
+  "culture": 1,
+  "faith": 3,
+  "cityStrength": 8,
+  "cost": 0,
+  "uniques": [
+    "Indicates the capital city",
+    "[+1 Faith] from [Forest] tiles [in this city]"
+  ],
+  "civilopediaText": [
+    {
+      "text": "Winterfell, the ancient seat of House Stark, stands as the heart of the North. Its ancient walls and the godswood within reflect the enduring traditions of the First Men."
+    }
+  ]
+},
+{
+  "name": "Northern Mead Hall",
+  "replaces": "Circus",
+  "uniqueTo": "North",
+  "happiness": 2,
+  "hurryCostModifier": 25,
+  "requiredTech": "Trapping",
+  "uniques": [
+    "[+5]% Production when constructing [Melee] units [in this city]"
+  ],
+  "civilopediaText": [
+    {
+      "text": "The Northern Mead Hall is a gathering place for the people of the North, where warriors, hunters, and families come together beneath the banners of their lords."
+    }
+  ]
 }
+
+
 ]
