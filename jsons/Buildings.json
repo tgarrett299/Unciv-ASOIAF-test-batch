@@ -207,9 +207,6 @@
   "cityStrength": 10,
   "cost": 75,
   "requiredTech": "Masonry",
-  "uniques": [
-    "Provides a defensive bonus to the city"
-  ],
   "civilopediaText": [
     {
       "text": "The Bloody Gate guards the principal mountain pass into the Vale, a formidable defensive position protecting the Vale from invasion."
