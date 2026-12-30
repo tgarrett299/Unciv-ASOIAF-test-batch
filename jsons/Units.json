@@ -294,6 +294,42 @@
   "promotions": [
     "Logistics"
   ],
-  "replacesArt": "Composite Bowman"
+    "attackSound": "arrow"
+},
+  {
+  "name": "Scorpion",
+  "unitType": "Siege",
+  "uniqueTo": "Dorne",
+  "replaces": "Catapult",
+  "movement": 2,
+  "strength": 8,
+  "rangedStrength": 11,
+  "range": 2,
+  "interceptRange": 2,
+  "cost": 100,
+  "requiredTech": "Mathematics",
+  "uniques": [
+    "[+200]% Strength <vs [City]>",
+    "[100]% chance to intercept air attacks",
+    "Can be purchased for [410] [Gold] [in all cities]"
+  ],
+  "attackSound": "metalhit"
+},
+  {
+  "name": "Sand Spears",
+  "unitType": "Sword",
+  "uniqueTo": "Dorne",
+  "replaces": "Pikeman",
+  "movement": 3,
+  "strength": 18,
+  "cost": 100,
+  "requiredTech": "Civil Service",
+  "upgradesTo": "Lancer",
+  "obsoleteTech": "Metallurgy",
+  "uniques": [
+    "[+50]% Strength <vs [Mounted] units>",
+    "Can be purchased for [380] [Gold] [in all cities]"
+  ],
+  "attackSound": "metalhit"
 }
 ]
