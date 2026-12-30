@@ -41,6 +41,7 @@
   "unitType": "Civilian",
   "uniqueTo": "Targaryens",
   "replaces": "Settler",
+  "movement": 3,
   "uniques": [
     "Unbuildable",
     "Founds a new city <by consuming this unit>"
