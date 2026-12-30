@@ -86,6 +86,7 @@
   "uniqueTo": "Targaryens",
   "replaces": "Great General",
   "movement": 2,
+  "strength": 5,
   "uniques": [
     "Empire enters a [8]-turn Golden Age <by consuming this unit>",
     "[+20]% Strength bonus for [Military] units within [1] tiles",
