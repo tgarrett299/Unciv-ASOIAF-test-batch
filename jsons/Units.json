@@ -221,9 +221,7 @@
   "cost": 90,
   "requiredTech": "Construction",
   "upgradesTo": "Crossbowman",
-  "uniques": [
-    "Ignores terrain cost"
-  ],
+  "promotions": ["Ignore terrain cost"],
   "attackSound": "arrow"
 }
 
