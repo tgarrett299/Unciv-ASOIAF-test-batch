@@ -263,7 +263,37 @@
     "Can be purchased for [500] [Gold] [in all cities]"
   ],
   "attackSound": "metalhit"
+},
+  {
+  "name": "Stagman",
+  "unitType": "Sword",
+  "replaces": "Longswordsman",
+  "uniqueTo": "Stormlands",
+  "movement": 3,
+  "strength": 24,
+  "cost": 150,
+  "requiredTech": "Steel",
+  "requiredResource": "Iron",
+  "uniques": [
+  "Can be purchased for [500] [Gold] [in all cities]"
+  ],
+    "attackSound": "metalhit"
+},
+  {
+  "name": "Stormland Archer",
+  "unitType": "Ranged",
+  "replaces": "Crossbowman",
+  "uniqueTo": "Stormlands",
+  "movement": 2,
+  "strength": 14,
+  "rangedStrength": 21,
+  "range": 2,
+  "cost": 140,
+  "requiredTech": "Machinery",
+  "purchaseCost": 500,
+  "promotions": [
+    "Logistics"
+  ],
+  "replacesArt": "Composite Bowman"
 }
-
-
 ]
