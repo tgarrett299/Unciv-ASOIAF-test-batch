@@ -191,8 +191,8 @@
   "cost": 0,
   "uniques": [
     "Indicates the capital city",
-    "[+2 Culture] from [Mountain] tiles [in this city]",
-    "[+1 Food] from [Mountain] tiles [in this city]"
+    "[+3 Culture] from [Mountain] tiles [in this city]",
+    "[+2 Food] from [Mountain] tiles [in this city]"
   ],
   "civilopediaText": [
     {
