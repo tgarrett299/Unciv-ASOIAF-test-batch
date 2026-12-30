@@ -203,13 +203,14 @@
   "outerColor": [139, 0, 0],
   "innerColor": [0, 0, 128],
   "uniqueName": "Family, Duty, Honor",
-  "uniqueText": "River-adjacent tiles provide +1 Food and +1 Production. Both civilizations gain +10% Great Person generation when declaring Friendship. Golden Ages last 50% longer. The Riverlands gain extra early spy in medieval era.",
+  "uniqueText": "River-adjacent tiles provide +1 Food and +1 Production. Both civilizations gain +10% Great Person generation when declaring Friendship. Golden Ages last 50% longer. The Riverlands gain an extra spy upon entering the Classical Era and another upon entering the Medieval Era.",
   "uniques": [
     "[+1 Food] from [River] tiles [in all cities]",
     "[+1 Production] from [River] tiles [in all cities]",
     "When declaring friendship, both parties gain a [+10]% boost to great person generation",
     "Gain an extra spy <upon entering the [Medieval era]>",
-    "[+50]% Golden Age length"
+    "[+50]% Golden Age length",
+    "Gain an extra spy <upon entering the [Classical era]>"
   ],
   "cities": [
     "Riverrun",
