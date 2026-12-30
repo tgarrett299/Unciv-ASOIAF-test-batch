@@ -119,7 +119,6 @@
   "uniqueName": "Defenders of the Vale",
   "uniqueText": "Vale units gain +15% Combat Strength when fighting in friendly territory. After earning their first Great General, Vale land units can cross Mountain tiles, allowing the knights of the Vale to ride through the mountains and descend upon their enemies. The Vale also builds Mountain Tunnels, specialized Mine improvements that provide +1 Production, plus +2 Production for every adjacent Mountain.",
   "uniques": [
-    "[+15]% Strength <when fortified>",
     "[+15]% Strength <for [All] units> <when fighting in [Friendly Land] tiles>",
     "Land units may cross [Mountain] tiles after the first [Great General] is earned"
     
