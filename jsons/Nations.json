@@ -329,9 +329,6 @@
   "Hellsgate Hall"
   ]
 },
-  Here’s the combined **Iron Islands nation entry**, with the 21 Bible city names included and the previously agreed 50% Gold reward from defeating enemy military units.
-
-```json
 {
   "name": "Iron Islands",
   "leaderName": "Balon Greyjoy",
