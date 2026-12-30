@@ -220,7 +220,7 @@
   "requiredTech": "Writing",
   "culture": 2,
     "uniques": [
-  "[-10]% Unhappiness <in this city>"
+  "[-10]% Unhappiness from [Population] [in this city]"
 ],
   "civilopediaText": [
     {
