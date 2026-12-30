@@ -308,8 +308,10 @@
   "name": "Riverside Garden",
   "replaces": "Garden",
   "uniqueTo": "Riverlands",
-  "maintenance": 1,
-  "hurryCostModifier": 25,
+    "cost": 120,
+"requiredTech": "Theology",
+"hurryCostModifier": 25,
+"maintenance": 1,
   "percentStatBonus": {
     "gold": 10
   },
@@ -349,6 +351,10 @@
   "name": "Stormlands Barracks",
   "replaces": "Barracks",
   "uniqueTo": "Stormlands",
+    "cost": 75,
+"requiredTech": "Bronze Working",
+"hurryCostModifier": 25,
+"maintenance": 1,
   "happiness": 1,
   "culture": 1,
   "uniques": [
@@ -386,9 +392,13 @@
   "name": "Desert Gardens",
   "replaces": "Garden",
   "uniqueTo": "Dorne",
+    "cost": 120,
+"requiredTech": "Theology",
+"hurryCostModifier": 25,
+"maintenance": 1,
   "food": 2,
   "uniques": [
-    "City must be founded on [Desert]",
+    "Must have an owned [Desert] within [3] tiles",
     "[+25]% Great Person generation",
     "[+1 Food] from [Wheat] tiles [in this city]",
     "[+1 Food] from [Bananas] tiles [in this city]",
