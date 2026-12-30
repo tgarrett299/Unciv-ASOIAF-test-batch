@@ -149,5 +149,33 @@
       "text": "The vast mines beneath Casterly Rock, source of the wealth and power of House Lannister."
     }
   ]
+},
+  {
+  "name": "The King's Road",
+  "buildingType": "Wonder",
+  "cost": 250,
+  "requiredTech": "The Wheel",
+  "uniques": [
+    "[+25]% [Gold] from Trade Routes"
+  ],
+  "civilopediaText": [
+    {
+      "text": "The King's Road, the great highway connecting the farthest reaches of the Seven Kingdoms to the Iron Throne."
+    }
+  ]
+},
+  {
+  "name": "The Painted Table",
+  "buildingType": "Wonder",
+  "cost": 250,
+  "requiredTech": "Construction",
+  "uniques": [
+    "Reveals the entire map"
+  ],
+  "civilopediaText": [
+    {
+      "text": "The Painted Table of Dragonstone, carved from wood and painted to depict the lands of Westeros."
+    }
+  ]
 }
 ]
