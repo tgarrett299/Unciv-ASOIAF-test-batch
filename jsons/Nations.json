@@ -328,5 +328,48 @@
   "Spotswood",
   "Hellsgate Hall"
   ]
+},
+  Here’s the combined **Iron Islands nation entry**, with the 21 Bible city names included and the previously agreed 50% Gold reward from defeating enemy military units.
+
+```json
+{
+  "name": "Iron Islands",
+  "leaderName": "Balon Greyjoy",
+  "adjective": ["Ironborn"],
+  "startBias": ["Coast"],
+  "preferredVictoryType": "Domination",
+  "outerColor": [20, 20, 20],
+  "innerColor": [0, 0, 0],
+  "uniqueName": "We Do Not Sow",
+  "uniqueText": "Coast tiles and sea-resource tiles provide additional Food. Gain Gold from defeating enemy military units.",
+  "uniques": [
+    "[+1 Food] from [Coast] tiles [in all cities]",
+    "[+1 Food] from [Fish] tiles [in all cities]",
+    "Earn [50]% of killed [Military] unit's [Strength] as [Gold]",
+    "Enables embarkation for land units"
+  ],
+  "cities": [
+    "Pyke",
+    "Lordsport",
+    "Pebbleton",
+    "Blacktide Castle",
+    "Crow Spike Keep",
+    "Grey King's Hall",
+    "Hammerhorn",
+    "Harlaw Hall",
+    "Hoare Castle",
+    "Iron Holt",
+    "Ten Towers",
+    "Tower of Glimmering",
+    "Volmark",
+    "Blacktide",
+    "Harlaw",
+    "Lonely Light",
+    "Orkmont",
+    "Saltcliffe",
+    "Shatterstone",
+    "Sealskin Point",
+    "Nagga's Hill"
+  ]
 }
 ]
