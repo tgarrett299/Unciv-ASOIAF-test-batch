@@ -359,5 +359,45 @@
       "text": "The Stormlands Barracks houses and trains the warriors of the Stormlands, preparing them to answer the call of House Baratheon."
     }
   ]
+},
+  {
+  "name": "Sunspear Palace",
+  "replaces": "Palace",
+  "uniqueTo": "Dorne",
+  "isNationalWonder": true,
+  "production": 3,
+  "science": 3,
+  "gold": 3,
+  "culture": 1,
+  "happiness": 3,
+  "cityStrength": 5,
+  "cost": 0,
+  "uniques": [
+    "Indicates the capital city",
+    "[+1 Production] from [Desert] tiles [in this city]"
+  ],
+  "civilopediaText": [
+    {
+      "text": "The palace of House Martell stands at Sunspear, seat of the rulers of Dorne."
+    }
+  ]
+},
+  {
+  "name": "Desert Gardens",
+  "replaces": "Garden",
+  "uniqueTo": "Dorne",
+  "food": 2,
+  "uniques": [
+    "City must be founded on [Desert]",
+    "[+25]% Great Person generation",
+    "[+1 Food] from [Wheat] tiles [in this city]",
+    "[+1 Food] from [Bananas] tiles [in this city]",
+    "[+1 Food] from [Deer] tiles [in this city]"
+  ],
+  "civilopediaText": [
+    {
+      "text": "Dornish gardens transform the harsh desert into productive oases, sustaining the population and nurturing the talents of the realm."
+    }
+  ]
 }
 ]
