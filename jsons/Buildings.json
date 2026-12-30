@@ -281,7 +281,47 @@
       "text": "The Northern Mead Hall is a gathering place for the people of the North, where warriors, hunters, and families come together beneath the banners of their lords."
     }
   ]
+},
+  {
+  "name": "Hall of the Riverlords",
+  "replaces": "Palace",
+  "uniqueTo": "Riverlands",
+  "isNationalWonder": true,
+  "production": 3,
+  "science": 3,
+  "gold": 3,
+  "culture": 4,
+  "cityStrength": 5,
+  "happiness": 2,
+  "cost": 0,
+  "uniques": [
+    "Indicates the capital city",
+    "[+1 Culture] from [River] tiles [in this city]"
+  ],
+  "civilopediaText": [
+    {
+      "text": "The Hall of the Riverlords, ancestral seat of House Tully at Riverrun, stands at the heart of the Riverlands."
+    }
+  ]
+},
+  {
+  "name": "Riverside Garden",
+  "replaces": "Garden",
+  "uniqueTo": "Riverlands",
+  "maintenance": 1,
+  "hurryCostModifier": 25,
+  "percentStatBonus": {
+    "gold": 10
+  },
+  "uniques": [
+    "[+25]% Great Person generation [in this city]",
+    "Must be next to [Fresh water]"
+  ],
+  "requiredTech": "Theology",
+  "civilopediaText": [
+    {
+      "text": "The Riverside Gardens of the Riverlands flourish along the banks of its many rivers, providing places of contemplation and prosperity for the great houses."
+    }
+  ]
 }
-
-
 ]
