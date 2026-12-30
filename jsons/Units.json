@@ -223,6 +223,44 @@
   "upgradesTo": "Crossbowman",
   "promotions": ["Ignore terrain cost"],
   "attackSound": "arrow"
+},
+  {
+  "name": "Riverlands Bowman",
+  "unitType": "Archery",
+  "uniqueTo": "Riverlands",
+  "replaces": "Composite Bowman",
+  "movement": 2,
+  "strength": 7,
+  "rangedStrength": 14,
+  "range": 2,
+  "cost": 90,
+  "requiredTech": "Construction",
+  "obsoleteTech": "Machinery",
+  "upgradesTo": "Crossbowman",
+  "promotions": [
+    "Extended Range"
+  ],
+  "attackSound": "arrow"
+},
+  {
+  "name": "Tully Household Guard",
+  "unitType": "Sword",
+  "uniqueTo": "Riverlands",
+  "replaces": "Longswordsman",
+  "movement": 2,
+  "strength": 23,
+  "cost": 150,
+  "requiredTech": "Steel",
+  "requiredResource": "Iron",
+  "upgradesTo": "Musketman",
+  "obsoleteTech": "Gunpowder",
+  "uniques": [
+    "Eliminates combat penalty for attacking across a coast",
+    "Eliminates combat penalty for attacking over a river",
+    "[+25]% Strength <when defending> <in [River] tiles>",
+    "Can be purchased for [500] [Gold] [in all cities]"
+  ],
+  "attackSound": "metalhit"
 }
 
 
