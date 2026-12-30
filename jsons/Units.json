@@ -189,6 +189,6 @@
     "Withdraws before melee combat <with [80]% chance>",
     "Can be purchased for [650] [Gold] [in all cities]"
   ],
-  "attackSound": "melee"
+  "attackSound": "nonmetalhit"
 }
 ]
