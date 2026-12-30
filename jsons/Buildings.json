@@ -399,7 +399,7 @@
   "food": 2,
   "uniques": [
     "Must have an owned [Desert] within [3] tiles",
-    "[+25]% Great Person generation",
+   "[+25]% Great Person generation [in this city]",
     "[+1 Food] from [Wheat] tiles [in this city]",
     "[+1 Food] from [Bananas] tiles [in this city]",
     "[+1 Food] from [Deer] tiles [in this city]"
