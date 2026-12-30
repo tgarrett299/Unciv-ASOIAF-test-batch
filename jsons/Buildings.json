@@ -220,7 +220,7 @@
   "requiredTech": "Writing",
   "culture": 2,
     "uniques": [
-  "Enables Defensive Pacts"
+  "[-10]% Unhappiness <in this city>"
 ]
   "civilopediaText": [
     {
