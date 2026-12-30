@@ -399,5 +399,47 @@
       "text": "Dornish gardens transform the harsh desert into productive oases, sustaining the population and nurturing the talents of the realm."
     }
   ]
+},
+  {
+  "name": "Iron Fleet Dockyards",
+  "replaces": "Lighthouse",
+  "uniqueTo": "Iron Islands",
+  "cost": 75,
+  "hurryCostModifier": 25,
+  "maintenance": 1,
+  "uniques": [
+    "Must be next to [Coast]",
+    "[+1 Food] from [Ocean] tiles [in this city]",
+    "[+1 Food] from [Coast] tiles [in this city]",
+    "[+1 Food] from [Fish] tiles [in this city]",
+    "[+10]% Production when constructing [Water] units [in this city]"
+  ],
+  "requiredTech": "Optics",
+  "civilopediaText": [
+    {
+      "text": "The Iron Fleet Dockyards maintain the ships of the Iron Islands, preparing the longships and warships of the Ironborn for voyages across the Sunset Sea."
+    }
+  ]
+},
+  {
+  "name": "The Seastone Chair",
+  "replaces": "Palace",
+  "uniqueTo": "Iron Islands",
+  "isNationalWonder": true,
+  "production": 3,
+  "science": 3,
+  "gold": 3,
+  "culture": 1,
+  "cost": 0,
+  "uniques": [
+    "Indicates the capital city",
+    "New [Water] units start with [30] XP [in this city]",
+    "[+10]% Production when constructing [Water] units [in this city]"
+  ],
+  "civilopediaText": [
+    {
+      "text": "The Seastone Chair, carved from an ancient black stone, is the seat of the Kings of the Iron Islands and the symbol of Greyjoy rule over the Ironborn."
+    }
+  ]
 }
 ]
