@@ -264,7 +264,7 @@
   "[+2 Culture] from [Iron] tiles [in all cities]",
   "[+2 Culture] from [Horses] tiles [in all cities]",
   "[+20]% Production when constructing [Ranged] units [in all cities]",
-  "Double quantity of [Iron] produced"
+  "[+100]% [Iron] resource production"
 ],
   "cities": [
     "Storm's End",
