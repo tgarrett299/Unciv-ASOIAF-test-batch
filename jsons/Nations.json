@@ -108,6 +108,45 @@
     "Greenshield",
     "Grayshield"
   ]
+},
+  {
+  "name": "Vale",
+  "leaderName": "Jon Arryn",
+  "adjective": ["Vale", "Valemen"],
+  "preferredVictoryType": "Domination",
+  "outerColor": [255, 255, 255],
+  "innerColor": [102, 204, 255],
+  "uniqueName": "Defenders of the Vale",
+  "uniqueText": "Vale armies gain +15% Combat Strength while Fortified. The Vale also builds Mountain Tunnels, specialized Mine improvements that provide +1 Production, plus +2 Production for every adjacent Mountain.",
+  "uniques": [
+    "[+15]% Strength <when fortified>"
+  ],
+  "startBias": ["Mountain"],
+  "cities": [
+    "The Eyrie",
+    "The Bloody Gate",
+    "Goldtown",
+    "Wickenden",
+    "Sisterton",
+    "Heart's Home",
+    "Ironoaks",
+    "Longbow Hall",
+    "Ninestars",
+    "Redfort",
+    "Runestone",
+    "Snakewood",
+    "Strongsong",
+    "Gulltown",
+    "Drearfort",
+    "Snow",
+    "Breakwater",
+    "Little Sister",
+    "Longsister",
+    "Sweet Sister",
+    "Paps",
+    "Pebble",
+    "Old Anchor"
+  ]
 }
 
 ]
