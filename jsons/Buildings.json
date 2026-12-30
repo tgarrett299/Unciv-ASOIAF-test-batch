@@ -177,5 +177,43 @@
       "text": "The Painted Table of Dragonstone, carved from wood and painted to depict the lands of Westeros."
     }
   ]
+},
+  {
+  "name": "The Moon Door",
+  "replaces": "Palace",
+  "uniqueTo": "Vale",
+  "isNationalWonder": true,
+  "production": 3,
+  "science": 3,
+  "gold": 3,
+  "culture": 1,
+  "cityStrength": 10,
+  "cost": 0,
+  "uniques": [
+    "Indicates the capital city",
+    "[+2 Culture] from [Mountain] tiles [in this city]",
+    "[+1 Food] from [Mountain] tiles [in this city]"
+  ],
+  "civilopediaText": [
+    {
+      "text": "The Moon Door, overlooking the Vale from the Eyrie, stands as a symbol of the Arryns' ancient mountain stronghold and its formidable defenses."
+    }
+  ]
+},
+  {
+  "name": "The Bloody Gate",
+  "replaces": "Walls",
+  "uniqueTo": "Vale",
+  "cityStrength": 10,
+  "cost": 75,
+  "requiredTech": "Masonry",
+  "uniques": [
+    "Provides a defensive bonus to the city"
+  ],
+  "civilopediaText": [
+    {
+      "text": "The Bloody Gate guards the principal mountain pass into the Vale, a formidable defensive position protecting the Vale from invasion."
+    }
+  ]
 }
 ]
