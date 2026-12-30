@@ -149,6 +149,49 @@
     "Pebble",
     "Old Anchor"
   ]
+},
+  
+{
+  "name": "North",
+  "leaderName": "Eddard Stark",
+  "adjective": ["Northmen"],
+  "startBias": ["Tundra"],
+  "outerColor": [128, 128, 128],
+  "innerColor": [255, 255, 255],
+  "uniqueName": "The North Remembers",
+  "uniqueText": "Tundra tiles provide +1 Food. Camp improvements provide +1 Production. Great Person improvements provide +2 Production. Gold tile purchases and Culture border expansion cost 50% less.",
+  "uniques": [
+    "[+1 Food] from [Tundra] tiles [in all cities]",
+    "[+1 Production] from [Camp] tiles [in all cities]",
+    "[+2 Production] from every [Great Improvement]",
+    "[-50]% Gold cost of acquiring tiles [in all cities]",
+    "[-50]% Culture cost of natural border growth [in all cities]"
+  ],
+  "cities": [
+    "Winterfell",
+    "Deepwood Motte",
+    "Wintertown",
+    "White Harbor",
+    "Barrowton",
+    "Driftwood Hall",
+    "Mormont Hall",
+    "Hornwood",
+    "Ironrath",
+    "Karhold",
+    "Last Hearth",
+    "Moat Cailin",
+    "Oldcastle",
+    "Torrhen Square",
+    "Widow's Watch",
+    "Wolf's Den",
+    "Crofter's Village",
+    "Deepdown",
+    "Goldgrass",
+    "Highpoint",
+    "King's House",
+    "Ramsgate",
+    "Saltspire",
+    "Stony Shore Village"
+  ]
 }
-
 ]
