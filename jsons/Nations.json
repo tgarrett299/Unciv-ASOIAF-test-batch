@@ -255,8 +255,8 @@
   "leaderName": "Robert Baratheon",
   "adjective": ["Stormlander", "Stormlanders"],
   "preferredVictoryType": "Domination",
-  "outerColor": [20, 20, 20],
-  "innerColor": [218, 165, 32],
+  "outerColor": [218, 165, 32],
+  "innerColor": [20, 20, 20],
   "uniqueName": "Stormlands' Fury",
   "uniqueText": "Killing enemy military units grants Culture equal to 60% of their Combat Strength. Worked tiles containing strategic resources provide +2 Culture each. Ranged military units receive +20% Production. Iron deposits produce double the normal amount of Iron.",
   "uniques": [
