@@ -335,8 +335,8 @@
   "adjective": ["Ironborn"],
   "startBias": ["Coast"],
   "preferredVictoryType": "Domination",
-  "outerColor": [20, 20, 20],
-  "innerColor": [0, 0, 0],
+  "outerColor": [220, 120, 135],
+  "innerColor": [20, 20, 20],
   "uniqueName": "We Do Not Sow",
   "uniqueText": "Coast tiles and sea-resource tiles provide additional Food. Gain Gold from defeating enemy military units.",
   "uniques": [
